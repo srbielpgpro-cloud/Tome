@@ -1,0 +1,2 @@
+discord.py
+# biblioteca do bot Discord
